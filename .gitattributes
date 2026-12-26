@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+*.pdf    binary
+*.png    binary
+*.bin    binary
+*.tflite binary
+
+# generated tables, left out of GitHub's language statistics
+single_cycle/kws/gen/** linguist-generated

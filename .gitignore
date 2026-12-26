@@ -1,0 +1,30 @@
+# simulation output
+build/
+*.vcd
+*.vvp
+
+# Vivado
+fpga/out/
+.Xil/
+*.jou
+*.log
+
+# EEMBC recordings and files made from them (not ours to share, see THIRD_PARTY.md)
+single_cycle/kws/inputs/
+single_cycle/kws/gen/*_tst_*.hex
+fpga/mem/
+
+# Python
+__pycache__/
+.venv/
+
+# LaTeX (diagrams.pdf is kept)
+**/docs/diagrams/*.aux
+**/docs/diagrams/*.out
+**/docs/diagrams/fig_*.pdf
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
